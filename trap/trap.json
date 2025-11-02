@@ -1,0 +1,6 @@
+{
+  "type": "js-trap",
+  "main": "index.js",
+  "description": "Bridge monitor trap - JS",
+  "version": "0.1.0"
+}
